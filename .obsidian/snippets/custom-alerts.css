@@ -116,6 +116,7 @@
 
 /* ########################################### */
 /* CAUTION CALLOUT (Strong Red Theme + RTL Support) */
+/* ########################################### */
 .callout[data-callout="caution"] {
   --callout-color: 220, 38, 38; /* Strong Red RGB */
   --callout-icon: lucide-alert-triangle; /* Warning triangle icon */
@@ -130,6 +131,7 @@
   justify-content: flex-start !important;
 }
 
+
 .callout[data-callout="caution"] .callout-icon svg {
   color: rgb(220, 38, 38) !important;
 }
@@ -141,6 +143,34 @@
   text-align: start !important;
 }
 
+
+/* ########################################### */
+/* Focus Alert */
+/* ########################################### */
+.callout[data-callout="focus"] {
+  --callout-color: 139, 92, 246;
+  --callout-icon: lucide-target;
+  background-color: rgba(139, 92, 246, 0.12); /* Soft purple background */
+}
+
+/* Strong Red Title Text & Icon */
+.callout[data-callout="focus"] .callout-title,
+.callout[data-callout="focus"] .callout-title-inner {
+  color: rgb(139, 92, 246) !important;
+  justify-content: flex-start !important;
+}
+
+
+.callout[data-callout="focus"] .callout-icon svg {
+  color: rgb(139, 92, 246) !important;
+}
+
+/* RTL Body Content */
+.callout[data-callout="focus"] .callout-content,
+.callout[data-callout="focus"] .callout-content :is(p, ul, ol, li) {
+/*   direction: rtl !important; */
+  text-align: start !important;
+}
 
 /* ==========================================
    CUSTOM CALLOUTS: FRAMEWORK & LIBRARIES

@@ -4,94 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "8eff0b60436d5375",
+        "id": "f906ccc0a6d1ea9b",
         "type": "tabs",
-        "dimension": 46.84986595174262,
         "children": [
           {
-            "id": "b8005df96d37d1d8",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CISCO/NetSec/Module 3 Mitigating Threats/3.1. Defending the Network/3.1.4 Communications Security - CIA.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "3.1.4 Communications Security - CIA"
-            }
-          },
-          {
-            "id": "71e49d6b49fa1f7b",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sec_bootcap/Security_plus/m/ass4.md",
-                "mode": "preview",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "ass4"
-            }
-          },
-          {
-            "id": "147474dac0177956",
+            "id": "4fd8bd118098e968",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sec_bootcap/Security_plus/Omar_Baggash_Ass3.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Omar_Baggash_Ass3"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "bd858885f6421a2f",
-        "type": "tabs",
-        "dimension": 53.15013404825737,
-        "children": [
-          {
-            "id": "472fa84dd44396c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sec_bootcap/Security_plus/Omar_Baggash_Ass3.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Omar_Baggash_Ass3"
-            }
-          },
-          {
-            "id": "54feab520f57effb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sec_bootcap/Security_plus/Omar_Baggash_Ass4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Omar_Baggash_Ass4"
-            }
-          }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -153,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 246.26997756958008,
-    "collapsed": true
+    "width": 246.26997756958008
   },
   "right": {
     "id": "488973dab3ceddcf",
@@ -260,8 +185,17 @@
       "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "54feab520f57effb",
+  "active": "4fd8bd118098e968",
   "lastOpenFiles": [
+    "file:/run/media/cyberspace/Extreme SSD/Network/GNS3 المهندس اصيل/for linux/README.md",
+    "CV/Omar Ebrahim Baggash.md",
+    "CV/عمر إبراهيم بجاش.md",
+    "api's.md",
+    "CV/IMG-20241011-WA0073.jpg",
+    "CV",
+    "IMG-20241011-WA0073.jpg",
+    "Untitled.md",
+    "CISCO/NetSec/Module 3 Mitigating Threats/3.1. Defending the Network/3.1.4 Communications Security - CIA.md",
     "Sec_bootcap/Security_plus/m/ass4.md",
     "Sec_bootcap/Security_plus/Omar_Baggash_Ass4.md",
     "Sec_bootcap/Security_plus/Omar_Baggash_Ass3.md",
@@ -273,8 +207,6 @@
     "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 190252.png",
     "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 190156.png",
     "Sec_bootcap/Security_plus/Assets/assignment_4/week password.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_4/strong pass.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 185755.png",
     "Sec_bootcap/Security_plus/Assets/assignment_4",
     "Sec_bootcap/Security_plus/Assets/New folder",
     "Sec_bootcap/Security_plus/m/Untitled 2.md",
@@ -294,18 +226,12 @@
     "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.2 Ethical Hacking Statement.md",
     "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.1 First Time in This CourseUntitled.md",
     "Sec_bootcap/Security_plus/m/Untitled.md",
-    "Sec_bootcap/Security_plus/m/ass3.md",
-    "Sec_bootcap/Security_plus/m/cyberacademy_deployment_security_report.md",
-    "ubuntu.md",
-    "Sec_bootcap/Security_plus/Omar_Baggash_Ass2.md",
-    "Sec_bootcap/Security_plus/Untitled.md",
     "Sec_bootcap/Security_plus/Assets/assignment_3",
     "Sec_bootcap/Security_plus/m/Unconfirmed 647581.crdownload",
     "Sec_bootcap/Security_plus/m",
     "Sec_bootcap/Security_plus/Assets/assignment_1/1-start-honeypot-service.png.~tmp",
     "Sec_bootcap/Security_plus/Assets/assignment_1",
     "Sec_bootcap/Security_plus/Assets",
-    "Sec_bootcap/Security_plus/New folder",
-    "Sec_bootcap/Security_plus/Unconfirmed 165116.crdownload"
+    "Sec_bootcap/Security_plus/New folder"
   ]
 }

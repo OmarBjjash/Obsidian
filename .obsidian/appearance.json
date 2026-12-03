@@ -6,12 +6,13 @@
     "hide-default-icon",
     "hide-title",
     "netacad-table",
-    "custom-alerts",
-    "fix-iconize",
-    "heading-colors",
-    "images",
     "special-block",
-    "cernter-mermaid"
+    "fix-iconize",
+    "custom-alerts",
+    "heading-colors",
+    "cernter-mermaid",
+    "images",
+    "images.sync-conflict-20260630-192200-TE5ZA7N"
   ],
   "accentColor": "",
   "showRibbon": true
