@@ -5,14 +5,16 @@
     "giv",
     "hide-default-icon",
     "hide-title",
-    "netacad-table",
-    "special-block",
-    "fix-iconize",
     "custom-alerts",
     "heading-colors",
+    "checklist-style",
+    "chatgpt-like",
+    "special-block",
     "cernter-mermaid",
-    "images",
-    "images.sync-conflict-20260630-192200-TE5ZA7N"
+    "wrap-tabs",
+    "fix-iconize",
+    "images.sync-conflict-20260630-192200-TE5ZA7N",
+    "images"
   ],
   "accentColor": "",
   "showRibbon": true

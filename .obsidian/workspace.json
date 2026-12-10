@@ -4,20 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "f906ccc0a6d1ea9b",
+        "id": "692419337d1f94a6",
         "type": "tabs",
         "children": [
           {
-            "id": "4fd8bd118098e968",
+            "id": "bba2bb9921451655",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Sec_bootcap/CEH/CEH Recommended Isolated Lab configuration.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "CEH Recommended Isolated Lab configuration"
+            }
+          },
+          {
+            "id": "c78acf96dfdf9fa6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CEH Recommended Isolation Configuration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CEH Recommended Isolation Configuration"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,53 +204,53 @@
       "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "4fd8bd118098e968",
+  "active": "c78acf96dfdf9fa6",
   "lastOpenFiles": [
-    "file:/run/media/cyberspace/Extreme SSD/Network/GNS3 المهندس اصيل/for linux/README.md",
-    "CV/Omar Ebrahim Baggash.md",
-    "CV/عمر إبراهيم بجاش.md",
-    "api's.md",
-    "CV/IMG-20241011-WA0073.jpg",
-    "CV",
-    "IMG-20241011-WA0073.jpg",
+    "Untitled 2.md",
+    "Sec_bootcap/CEH/CEH Recommended Isolated Lab configuration.md",
     "Untitled.md",
-    "CISCO/NetSec/Module 3 Mitigating Threats/3.1. Defending the Network/3.1.4 Communications Security - CIA.md",
-    "Sec_bootcap/Security_plus/m/ass4.md",
-    "Sec_bootcap/Security_plus/Omar_Baggash_Ass4.md",
-    "Sec_bootcap/Security_plus/Omar_Baggash_Ass3.md",
-    "Sec_bootcap/Security_plus/Assets/assignment_4/report-generator.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 191315.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_4/windows-system-auditor-ui.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_4/linux-system-auditor-ui.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 190323.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 190252.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-11-21 190156.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_4/week password.png",
-    "Sec_bootcap/Security_plus/Assets/assignment_4",
-    "Sec_bootcap/Security_plus/Assets/New folder",
+    "Untitled.base",
+    "Sec_bootcap/CEH/temp/ass5.md",
+    "Sec_bootcap/CEH/temp/ass4.md",
+    "Sec_bootcap/CEH/temp/ass6.md",
+    "Sec_bootcap/CEH/Assets/assignment_5/CyberXbyte Profile Screen shot.png",
+    "Sec_bootcap/CEH/Assets/assignment_5",
+    "Untitled 1.md",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/windows_server22-3.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-09 182439.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-08 034907.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 063313.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 062936.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 062846.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 061906.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 061131.png",
+    "Sec_bootcap/Security_plus/Assets/assignment_1/Screenshot 2026-12-05 043750.png",
+    "Sec_bootcap/Security_plus/m/Untitled.md",
     "Sec_bootcap/Security_plus/m/Untitled 2.md",
-    "Sec_bootcap/Security_plus/m/ass4 english.md",
     "Sec_bootcap/Security_plus/m/Untitled 1.md",
     "Sec_bootcap/Security_plus/m/deep plan.md",
+    "Sec_bootcap/Security_plus/m/cyberacademy_deployment_security_report.md",
+    "Sec_bootcap/Security_plus/m/ass5.md",
+    "Sec_bootcap/Security_plus/m/ass4.md",
     "Sec_bootcap/Security_plus/m/ass4 plan.md",
-    "CISCO/NetSec/Module 4.5 Check Point/Check point.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.1. Current State of Affairs/1.1.5 Video - Anatomy of an Attack.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.1. Current State of Affairs/1.1.3 Vectors of Network Attacks.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.1. Current State of Affairs/1.1.2 Reasons for Network Security.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.1. Current State of Affairs/1.1.1 Networks Are Targets.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.6 What Will I Learn in this Module_.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.5 Why Should I Take this Module_.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.4 Inclusive Language.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.3 Download and Install Packet Tracer.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.2 Ethical Hacking Statement.md",
-    "CISCO/NetSec/Module 1 Securing Networks/1.0. Introduction/1.0.1 First Time in This CourseUntitled.md",
-    "Sec_bootcap/Security_plus/m/Untitled.md",
-    "Sec_bootcap/Security_plus/Assets/assignment_3",
-    "Sec_bootcap/Security_plus/m/Unconfirmed 647581.crdownload",
-    "Sec_bootcap/Security_plus/m",
-    "Sec_bootcap/Security_plus/Assets/assignment_1/1-start-honeypot-service.png.~tmp",
-    "Sec_bootcap/Security_plus/Assets/assignment_1",
-    "Sec_bootcap/Security_plus/Assets",
-    "Sec_bootcap/Security_plus/New folder"
+    "Sec_bootcap/Security_plus/m/ass4 english.md",
+    "Sec_bootcap/Security_plus/m/ass3.md",
+    "Sec_bootcap/Security_plus/web app project.md",
+    "Sec_bootcap/Security_plus/Tools to install.md",
+    "Sec_bootcap/Security_plus/Omar_Baggash_Ass5.md",
+    "Sec_bootcap/Security_plus/Omar_Baggash_Ass4.md",
+    "Sec_bootcap/Security_plus/Omar_Baggash_Ass3.md",
+    "Sec_bootcap/Security_plus/Omar_Baggash_Ass2.md",
+    "Sec_bootcap/Security_plus/Omar_Baggash_Ass1.md",
+    "Sec_bootcap/Security_plus/assignment 3 check list.md",
+    "Sec_bootcap/Security_plus/All Labs Combined.md",
+    "Sec_bootcap/fundimentals/التكليف العاشر أداة معالجة طلبات HTTP وبناء REST API(PHP).md.part",
+    "Sec_bootcap/fundimentals/التكليف الحادي عشر أداة الحماية من ثغرات حقن قواعد البيانات (SQLi)Defense.md.part",
+    "Sec_bootcap/fundimentals/التكليف الثاني عشر نظام رفع الملفات الآمن والتحقق متعدد الطبقات.md.part",
+    "Sec_bootcap/fundimentals/التكليف الثالث عشر أداة إدارة الجلسات والكوكيز المحمية (& Session)Cookie Security.md.part",
+    "Sec_bootcap/fundimentals/التكليف التاسع أداة مراقبة سلامة الملفات File Integrety Monitoring (FIM).md.part",
+    "Sec_bootcap/fundimentals/Gemini-framework_and_library.png.jpg.part",
+    "Sec_bootcap/fundimentals/chatGPT-framework_and_library.png.part",
+    "Sec_bootcap/Security_plus/Assets/assignment_5"
   ]
 }

@@ -1,0 +1,110 @@
+
+/* =========================================
+ *   Mermaid — compact, consistent styling
+ *   ========================================= */
+
+/* Diagram container */
+.markdown-preview-view .mermaid,
+.markdown-rendered .mermaid {
+    max-width: 100%;
+    max-height: 620px;
+    overflow: auto;
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+    background: var(--background-secondary);
+}
+
+/* Keep SVG proportional and prevent oversized diagrams */
+.markdown-preview-view .mermaid svg,
+.markdown-rendered .mermaid svg {
+    display: block;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+/* Main nodes */
+.markdown-preview-view .mermaid .node rect,
+.markdown-preview-view .mermaid .node polygon,
+.markdown-preview-view .mermaid .node circle,
+.markdown-preview-view .mermaid .node ellipse,
+.markdown-rendered .mermaid .node rect,
+.markdown-rendered .mermaid .node polygon,
+.markdown-rendered .mermaid .node circle,
+.markdown-rendered .mermaid .node ellipse {
+    fill: var(--background-primary) !important;
+    stroke: var(--interactive-accent) !important;
+    stroke-width: 1.5px !important;
+}
+
+/* Node text */
+.markdown-preview-view .mermaid .nodeLabel,
+.markdown-preview-view .mermaid .label,
+.markdown-rendered .mermaid .nodeLabel,
+.markdown-rendered .mermaid .label {
+    color: var(--text-normal) !important;
+    fill: var(--text-normal) !important;
+    font-family: var(--font-text);
+    font-size: 14px !important;
+}
+
+/* Edges and arrows */
+.markdown-preview-view .mermaid .edgePath .path,
+.markdown-rendered .mermaid .edgePath .path {
+    stroke: var(--text-muted) !important;
+    stroke-width: 1.5px !important;
+}
+
+.markdown-preview-view .mermaid marker path,
+.markdown-rendered .mermaid marker path {
+    fill: var(--text-muted) !important;
+    stroke: var(--text-muted) !important;
+}
+
+/* Edge labels */
+.markdown-preview-view .mermaid .edgeLabel,
+.markdown-rendered .mermaid .edgeLabel {
+    background-color: var(--background-secondary) !important;
+    color: var(--text-muted) !important;
+    fill: var(--text-muted) !important;
+    font-size: 12px !important;
+}
+
+/* Subgraphs */
+.markdown-preview-view .mermaid .cluster rect,
+.markdown-rendered .mermaid .cluster rect {
+    fill: var(--background-secondary) !important;
+    stroke: var(--background-modifier-border) !important;
+    stroke-width: 1px !important;
+}
+
+/* Subgraph titles */
+.markdown-preview-view .mermaid .cluster-label,
+.markdown-rendered .mermaid .cluster-label {
+    color: var(--text-normal) !important;
+    fill: var(--text-normal) !important;
+    font-weight: 600;
+}
+
+/* Sequence diagrams */
+.markdown-preview-view .mermaid .actor,
+.markdown-rendered .mermaid .actor {
+    fill: var(--background-primary) !important;
+    stroke: var(--interactive-accent) !important;
+}
+
+.markdown-preview-view .mermaid .messageLine0,
+.markdown-preview-view .mermaid .messageLine1,
+.markdown-rendered .mermaid .messageLine0,
+.markdown-rendered .mermaid .messageLine1 {
+    stroke: var(--text-muted) !important;
+}
+
+.markdown-preview-view .mermaid .messageText,
+.markdown-preview-view .mermaid .actor > text,
+.markdown-rendered .mermaid .messageText,
+.markdown-rendered .mermaid .actor > text {
+    fill: var(--text-normal) !important;
+}

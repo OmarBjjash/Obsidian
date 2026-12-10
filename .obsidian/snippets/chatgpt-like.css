@@ -1,0 +1,241 @@
+/*
+Obsidian — ChatGPT-like reading style
+-------------------------------------
+Place this file in: <vault>/.obsidian/snippets/chatgpt-like.css
+Then enable it in Settings → Appearance → CSS snippets.
+
+Designed to preserve manually numbered headings such as:
+## 1. Recommended Network Architecture
+### 1.1 Physical Laptop
+### 1.2 Network Components
+
+This snippet does NOT generate heading numbers automatically.
+*/
+
+:root {
+  --cgpt-content-width: 900px;
+  --cgpt-body-line-height: 1.68;
+  --cgpt-paragraph-spacing: 0.9em;
+}
+
+/* Comfortable, centered reading column */
+.markdown-reading-view .markdown-preview-sizer,
+.markdown-source-view.mod-cm6 .cm-sizer {
+  max-width: var(--cgpt-content-width);
+  margin-inline: auto;
+}
+
+.markdown-reading-view .markdown-preview-view,
+.markdown-source-view.mod-cm6 {
+  --file-line-width: var(--cgpt-content-width);
+}
+
+/* Main text */
+.markdown-reading-view,
+.markdown-source-view.mod-cm6 {
+  line-height: var(--cgpt-body-line-height);
+  font-size: 1rem;
+}
+
+.markdown-reading-view p,
+.markdown-source-view.mod-cm6 .cm-line {
+  line-height: var(--cgpt-body-line-height);
+}
+
+.markdown-reading-view p {
+  margin-block: var(--cgpt-paragraph-spacing);
+}
+
+/* Heading hierarchy */
+.markdown-reading-view h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  margin-top: 0.25em;
+  margin-bottom: 1em;
+}
+
+.markdown-reading-view h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 1.48rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-top: 2em;
+  margin-bottom: 0.8em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.markdown-reading-view h3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 1.19rem;
+  line-height: 1.4;
+  font-weight: 680;
+  margin-top: 1.45em;
+  margin-bottom: 0.55em;
+}
+
+.markdown-reading-view h4,
+.markdown-source-view.mod-cm6 .HyperMD-header-4 {
+  font-size: 1.04rem;
+  font-weight: 680;
+  margin-top: 1.2em;
+  margin-bottom: 0.45em;
+}
+
+/* Emphasis */
+.markdown-reading-view strong,
+.markdown-source-view.mod-cm6 strong {
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.markdown-reading-view em {
+  color: var(--text-normal);
+}
+
+/* Lists: clean spacing and clear nesting */
+.markdown-reading-view ul,
+.markdown-reading-view ol {
+  padding-inline-start: 1.55em;
+  margin-block: 0.7em 1em;
+}
+
+.markdown-reading-view li {
+  padding-inline-start: 0.2em;
+  margin-block: 0.32em;
+}
+
+.markdown-reading-view li > ul,
+.markdown-reading-view li > ol {
+  margin-block: 0.35em 0.55em;
+}
+
+.markdown-reading-view li::marker {
+  color: var(--text-muted);
+}
+
+/* Task checkboxes */
+.markdown-reading-view .task-list-item {
+  margin-block: 0.4em;
+}
+
+.markdown-reading-view input[type="checkbox"] {
+  margin-inline-end: 0.45em;
+  vertical-align: middle;
+}
+
+/* Blockquotes and Obsidian callouts */
+.markdown-reading-view blockquote {
+  margin: 1.1em 0;
+  padding: 0.15em 1em;
+  border-inline-start: 3px solid var(--interactive-accent);
+  color: var(--text-muted);
+  background: var(--background-secondary);
+  border-radius: 0 8px 8px 0;
+}
+
+.markdown-reading-view .callout {
+  margin-block: 1.15em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.markdown-reading-view .callout-title {
+  font-weight: 700;
+  padding: 0.75em 1em;
+}
+
+.markdown-reading-view .callout-content {
+  padding: 0 1em 0.85em;
+}
+
+.markdown-reading-view .callout-content > :first-child {
+  margin-top: 0.35em;
+}
+
+.markdown-reading-view .callout-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* Code: readable inline code and restrained code blocks */
+.markdown-reading-view code,
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  font-size: 0.9em;
+  padding: 0.12em 0.35em;
+  border-radius: 5px;
+  background: var(--code-background);
+}
+
+.markdown-reading-view pre {
+  padding: 1em 1.1em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 9px;
+  line-height: 1.55;
+}
+
+.markdown-reading-view pre code {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  font-size: 0.88em;
+}
+
+/* Tables */
+.markdown-reading-view table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-block: 1.2em;
+  font-size: 0.94em;
+}
+
+.markdown-reading-view th {
+  font-weight: 700;
+  background: var(--background-secondary);
+  text-align: start;
+}
+
+.markdown-reading-view th,
+.markdown-reading-view td {
+  padding: 0.65em 0.8em;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.markdown-reading-view tr:nth-child(even) td {
+  background: var(--background-secondary-alt);
+}
+
+/* Horizontal separators */
+.markdown-reading-view hr {
+  border: 0;
+  border-top: 1px solid var(--background-modifier-border);
+  margin-block: 2em;
+}
+
+/* Links */
+.markdown-reading-view a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* Keep the editor's source view visually close to the rendered view */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-list-line {
+  line-height: var(--cgpt-body-line-height);
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-quote {
+  color: var(--text-muted);
+}
+
+/* Narrow screens */
+@media (max-width: 700px) {
+  .markdown-reading-view h1 { font-size: 1.7rem; }
+  .markdown-reading-view h2 { font-size: 1.32rem; }
+  .markdown-reading-view h3 { font-size: 1.12rem; }
+  .markdown-reading-view pre { white-space: pre-wrap; }
+}

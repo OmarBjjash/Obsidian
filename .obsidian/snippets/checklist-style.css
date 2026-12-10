@@ -1,0 +1,147 @@
+
+/* =========================================
+ *   Checklist — Reading View
+ *   ========================================= */
+
+.markdown-preview-view ul:has(> li.task-list-item),
+.markdown-rendered ul:has(> li.task-list-item) {
+    list-style: none;
+    padding: 0.99rem 3rem;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+    background: var(--background-secondary);
+}
+
+.markdown-preview-view li.task-list-item,
+.markdown-rendered li.task-list-item {
+    list-style: none;
+    margin: 0.45rem 0;
+    padding: 0.25rem 0;
+}
+
+.markdown-preview-view li.task-list-item > input[type="checkbox"],
+.markdown-rendered li.task-list-item > input[type="checkbox"] {
+    accent-color: var(--interactive-accent);
+    margin-right: 0.55rem;
+}
+
+.markdown-preview-view li.task-list-item.is-checked,
+.markdown-rendered li.task-list-item.is-checked {
+    color: var(--text-muted);
+    text-decoration: line-through;
+    text-decoration-color: var(--text-faint);
+}
+
+/* =========================================
+ *   Checklist — Live Preview / Editor
+ *   ========================================= */
+
+/* Task lines */
+.markdown-source-view.mod-cm6 .HyperMD-task-line {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+/* Task checkboxes */
+.markdown-source-view.mod-cm6 input.task-list-item-checkbox {
+    accent-color: var(--interactive-accent);
+    transform: scale(1.05);
+}
+
+/* Completed task text */
+.markdown-source-view.mod-cm6 .HyperMD-task-line[data-task="x"],
+.markdown-source-view.mod-cm6 .HyperMD-task-line[data-task="X"] {
+    color: var(--text-muted);
+}
+
+/* Task markers */
+.markdown-source-view.mod-cm6 .cm-formatting-task {
+    color: var(--interactive-accent);
+}
+
+/* Nested task indentation */
+.markdown-source-view.mod-cm6 .HyperMD-task-line {
+    line-height: 1.7;
+}
+
+/* =========================================
+ *   Checklist Callout Styling
+ *   ========================================= */
+
+/* Checklist container */
+.callout[data-callout="checklist"] {
+    --callout-color: 120, 120, 120;
+    --callout-icon: lucide-list-checks;
+
+    background: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 1.2em 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Remove default callout title background */
+.callout[data-callout="checklist"] .callout-title {
+    padding: 0 0 12px 0;
+    border-bottom: 1px solid var(--background-modifier-border);
+    margin-bottom: 12px;
+}
+
+/* Title */
+.callout[data-callout="checklist"] .callout-title-inner {
+    font-size: 1.05em;
+    font-weight: 650;
+    color: var(--text-normal);
+}
+
+/* Icon */
+.callout[data-callout="checklist"] .callout-icon {
+    color: var(--text-muted);
+}
+
+/* Checklist content */
+.callout[data-callout="checklist"] .callout-content {
+    padding: 0;
+}
+
+/* Individual task */
+.callout[data-callout="checklist"] .task-list-item {
+    margin: 12px 0;
+    padding: 0;
+    color: var(--text-normal);
+    line-height: 1.5;
+}
+
+/* Checkbox */
+.callout[data-callout="checklist"] input[type="checkbox"] {
+    accent-color: var(--interactive-accent);
+    width: 16px;
+    height: 16px;
+    margin-right: 9px;
+    vertical-align: middle;
+}
+
+/* Completed task */
+.callout[data-callout="checklist"] .task-list-item.is-checked {
+    color: var(--text-muted);
+    text-decoration: line-through;
+    text-decoration-color: var(--text-faint);
+}
+
+/* Nested tasks */
+.callout[data-callout="checklist"] .task-list-item ul {
+    margin-top: 8px;
+    margin-left: 22px;
+}
+
+/* Paragraph spacing */
+.callout[data-callout="checklist"] p {
+    margin: 4px 0;
+}
+
+/* Progress separator */
+.callout[data-callout="checklist"] hr {
+    border-color: var(--background-modifier-border);
+    margin: 14px 0;
+}
