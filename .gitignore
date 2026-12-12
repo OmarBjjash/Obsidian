@@ -1,9 +1,21 @@
 # Ignore everything
 *
 
-# Keep the .gitignore file itself (optional but recommended)
+# Keep .gitignore
 !.gitignore
 
-# Keep the .obsidian folder and everything inside it
+# Allow .obsidian
 !.obsidian/
-!.obsidian/**
+
+# Ignore everything directly inside .obsidian
+.obsidian/*
+
+# Allow specific folders
+!.obsidian/icons/
+!.obsidian/icons/**
+
+!.obsidian/themes/
+!.obsidian/themes/**
+
+!.obsidian/snippets/
+!.obsidian/snippets/**

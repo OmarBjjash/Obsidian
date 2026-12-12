@@ -116,7 +116,6 @@
 
 /* ########################################### */
 /* CAUTION CALLOUT (Strong Red Theme + RTL Support) */
-/* ########################################### */
 .callout[data-callout="caution"] {
   --callout-color: 220, 38, 38; /* Strong Red RGB */
   --callout-icon: lucide-alert-triangle; /* Warning triangle icon */
@@ -131,7 +130,6 @@
   justify-content: flex-start !important;
 }
 
-
 .callout[data-callout="caution"] .callout-icon svg {
   color: rgb(220, 38, 38) !important;
 }
@@ -143,34 +141,6 @@
   text-align: start !important;
 }
 
-
-/* ########################################### */
-/* Focus Alert */
-/* ########################################### */
-.callout[data-callout="focus"] {
-  --callout-color: 139, 92, 246;
-  --callout-icon: lucide-target;
-  background-color: rgba(139, 92, 246, 0.12); /* Soft purple background */
-}
-
-/* Strong Red Title Text & Icon */
-.callout[data-callout="focus"] .callout-title,
-.callout[data-callout="focus"] .callout-title-inner {
-  color: rgb(139, 92, 246) !important;
-  justify-content: flex-start !important;
-}
-
-
-.callout[data-callout="focus"] .callout-icon svg {
-  color: rgb(139, 92, 246) !important;
-}
-
-/* RTL Body Content */
-.callout[data-callout="focus"] .callout-content,
-.callout[data-callout="focus"] .callout-content :is(p, ul, ol, li) {
-/*   direction: rtl !important; */
-  text-align: start !important;
-}
 
 /* ==========================================
    CUSTOM CALLOUTS: FRAMEWORK & LIBRARIES
@@ -196,6 +166,432 @@
 .callout[data-callout="github"] {
   --callout-color: 110, 84, 148; /* GitHub Purple RGB */
   --callout-icon: lucide-github; /* Built-in Lucide GitHub icon */
-  background-color: rgba(51, 1, 108, 0.2); /* Light purple background */
+  background-color: rgba(54, 10, 104, 0.2); /* Light purple background */
 }
 
+/* ==========================================
+   VULNERABILITIES & MITIGATIONS
+   ========================================== */
+
+/* Vulnerabilities */
+.callout[data-callout="vulnerabilities"] {
+  --callout-color: 220, 38, 38;
+  --callout-icon: lucide-shield-alert;
+  --custom-title-color: rgb(185, 28, 28);
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+/* Mitigations */
+.callout[data-callout="mitigations"] {
+  --callout-color: 22, 163, 74;
+  --callout-icon: lucide-shield-check;
+  --custom-title-color: rgb(21, 128, 61);
+  background-color: rgba(22, 163, 74, 0.1);
+}
+
+/* ==========================================
+   TITLE COLOR — ALL HEADING LEVELS
+   ========================================== */
+
+/* Reading View */
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title-inner,
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title-inner :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--custom-title-color) !important;
+}
+
+/* Live Preview */
+.markdown-source-view.mod-cm6 .callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title-inner,
+.markdown-source-view.mod-cm6 .callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title-inner .cm-header {
+  color: var(--custom-title-color) !important;
+}
+
+/* ==========================================
+   ICON COLOR & ALIGNMENT
+   ========================================== */
+
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title {
+  display: flex;
+  align-items: center !important;
+  gap: 8px;
+}
+
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-icon {
+  color: var(--custom-title-color) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-icon svg {
+  color: var(--custom-title-color) !important;
+}
+
+/* ==========================================
+   LARGER ICONS FOR HEADING TITLES
+   ========================================== */
+
+/* Reading View */
+.callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title:has(h1, h2, h3, h4, h5, h6) .callout-icon svg {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+/* Live Preview */
+.markdown-source-view.mod-cm6 .callout:is(
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"]
+) .callout-title:has(.cm-header) .callout-icon svg {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+
+
+
+
+
+/* ############################################################# */
+/* ############################################################# */
+
+/* ############## Title and Icons symmetric #################### */
+
+/* ############################################################# */
+/* ############################################################# */
+
+
+/* =========================================================
+   UNIVERSAL TITLE COLORS, ALIGNMENT & HEADING SIZING
+   ========================================================= */
+
+/* 1. Define darker title colors for all custom alerts */
+
+.callout[data-callout="questions"] {
+  --custom-title-color: rgb(185, 28, 28);
+}
+
+.callout[data-callout="process"] {
+  --custom-title-color: rgb(107, 33, 168);
+}
+
+.callout[data-callout="threads"] {
+  --custom-title-color: rgb(194, 65, 12);
+}
+
+.callout[data-callout="services"] {
+  --custom-title-color: rgb(15, 118, 110);
+}
+
+.callout[data-callout="answer"] {
+  --custom-title-color: rgb(21, 128, 61);
+}
+
+.callout[data-callout="solution"] {
+  --custom-title-color: rgb(29, 78, 121);
+}
+
+.callout[data-callout="click"] {
+  --custom-title-color: rgb(190, 24, 93);
+}
+
+.callout[data-callout="caution"] {
+  --custom-title-color: rgb(185, 28, 28);
+}
+
+.callout[data-callout="framework"] {
+  --custom-title-color: rgb(67, 56, 202);
+}
+
+.callout[data-callout="libraries"] {
+  --custom-title-color: rgb(3, 105, 161);
+}
+
+.callout[data-callout="github"] {
+  --custom-title-color: rgb(88, 52, 125);
+}
+
+
+/* =========================================================
+   2. TITLE COLOR — READING VIEW & LIVE PREVIEW
+   ========================================================= */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title-inner,
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title-inner :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--custom-title-color) !important;
+}
+
+/* Live Preview heading colors */
+
+.markdown-source-view.mod-cm6 .callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title-inner .cm-header {
+  color: var(--custom-title-color) !important;
+}
+
+
+/* =========================================================
+   3. ICON & TITLE ALIGNMENT
+   ========================================================= */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title {
+  display: flex;
+  align-items: center !important;
+  gap: 8px;
+}
+
+/* Title container */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title-inner {
+  display: flex;
+  align-items: center;
+}
+
+/* Remove heading margins that cause misalignment */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title-inner :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 !important;
+  line-height: 1.2;
+}
+
+
+/* =========================================================
+   4. ICON COLORS & ALIGNMENT
+   ========================================================= */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-icon {
+  color: var(--custom-title-color) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-icon svg {
+  color: var(--custom-title-color) !important;
+}
+
+
+/* =========================================================
+   5. LARGER ICONS FOR HEADING-BASED TITLES
+   ========================================================= */
+
+/* Reading View */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title:has(h1, h2, h3, h4, h5, h6) .callout-icon svg {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+/* Live Preview */
+
+.markdown-source-view.mod-cm6 .callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="caution"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"]
+) .callout-title:has(.cm-header) .callout-icon svg {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+
+
+/* ==========================================
+   SUBJECT HEADER CALLOUT
+   ========================================== */
+
+.callout[data-callout="subject"] {
+  --callout-color: 79, 70, 229;
+  --callout-icon: lucide-book-marked;
+  --custom-title-color: rgb(67, 56, 202);
+
+  background-color: rgba(79, 70, 229, 0.10);
+  border-left: 4px solid rgb(79, 70, 229);
+}
+
+/* Title and heading colors */
+.callout[data-callout="subject"] .callout-title-inner,
+.callout[data-callout="subject"] .callout-title-inner :is(h1, h2, h3, h4, h5, h6),
+.markdown-source-view.mod-cm6 .callout[data-callout="subject"] .callout-title-inner .cm-header {
+  color: var(--custom-title-color) !important;
+}
+
+/* Alignment */
+.callout[data-callout="subject"] .callout-title {
+  display: flex;
+  align-items: center !important;
+  gap: 10px;
+}
+
+.callout[data-callout="subject"] .callout-title-inner {
+  display: flex;
+  align-items: center;
+}
+
+.callout[data-callout="subject"] .callout-title-inner :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 !important;
+  line-height: 1.2;
+}
+
+/* Icon */
+.callout[data-callout="subject"] .callout-icon {
+  color: var(--custom-title-color) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.callout[data-callout="subject"] .callout-icon svg {
+  color: var(--custom-title-color) !important;
+}
+
+/* Larger icon for heading titles */
+.callout[data-callout="subject"] .callout-title:has(h1, h2, h3, h4, h5, h6) .callout-icon svg,
+.markdown-source-view.mod-cm6 .callout[data-callout="subject"] .callout-title:has(.cm-header) .callout-icon svg {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+/* Subject header content */
+.callout[data-callout="subject"] .callout-content {
+  border-top: 1px solid rgba(79, 70, 229, 0.2);
+}
