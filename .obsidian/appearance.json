@@ -6,15 +6,15 @@
     "hide-default-icon",
     "hide-title",
     "custom-alerts",
-    "heading-colors",
-    "checklist-style",
-    "chatgpt-like",
-    "special-block",
-    "cernter-mermaid",
-    "wrap-tabs",
     "fix-iconize",
+    "heading-colors",
     "images.sync-conflict-20260630-192200-TE5ZA7N",
-    "images"
+    "netacad-table",
+    "pdf-keep-code-together",
+    "special-block",
+    "special-text",
+    "table-header-color",
+    "wrap-tabs"
   ],
   "accentColor": "",
   "showRibbon": true

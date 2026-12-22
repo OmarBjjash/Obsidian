@@ -595,3 +595,39 @@
 .callout[data-callout="subject"] .callout-content {
   border-top: 1px solid rgba(79, 70, 229, 0.2);
 }
+
+
+
+
+/* =========================================================
+ *  REMOVE BLACK BORDER / OUTLINE FROM CUSTOM CALLOUTS
+ *  ========================================================= */
+
+.callout:is(
+  [data-callout="questions"],
+  [data-callout="process"],
+  [data-callout="threads"],
+  [data-callout="services"],
+  [data-callout="answer"],
+  [data-callout="solution"],
+  [data-callout="click"],
+  [data-callout="framework"],
+  [data-callout="libraries"],
+  [data-callout="github"],
+  [data-callout="vulnerabilities"],
+  [data-callout="mitigations"],
+  [data-callout="caution"]
+) {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Subject callout: drop the outer black border but keep the
+ *  intentional colored left accent */
+.callout[data-callout="subject"] {
+  border: none !important;
+  border-left: 4px solid rgb(79, 70, 229) !important;
+  outline: none !important;
+  box-shadow: none !important;
+}

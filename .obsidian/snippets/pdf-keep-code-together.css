@@ -1,0 +1,7 @@
+@media print {
+  /* Keep fenced code blocks together */
+  pre, code {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}
